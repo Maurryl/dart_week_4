@@ -1,0 +1,1 @@
+{original: Mutanu, reversed: unatuM, length: 6, upper: MUTANU, lower: mutanu, timestamp: 2025-10-21 18:39:14}
